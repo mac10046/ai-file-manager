@@ -104,6 +104,6 @@ Make sure your code follows the project’s standards and includes tests where a
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [Creative Commons Zero v1.0 Universal](LICENSE).
 
 ---
