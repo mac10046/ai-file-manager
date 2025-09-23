@@ -107,3 +107,16 @@ Make sure your code follows the project’s standards and includes tests where a
 This project is licensed under the [Creative Commons Zero v1.0 Universal](LICENSE).
 
 ---
+
+## Docker Development with DevContainers
+
+To develop in a Docker container with Node.js and Python support:
+
+1. Make sure you have [Docker](https://www.docker.com/get-started) and [VS Code](https://code.visualstudio.com/) installed.
+2. Install the [Dev Containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) in VS Code.
+3. Open the project folder in VS Code.
+4. When prompted, or via the Command Palette, select "Reopen in Container".
+5. The container will build and install dependencies from `requirements.txt` (Python) and `package.json` (Node.js).
+6. You can now develop with both Node.js and Python in an isolated environment.
+
+Configuration files are located in the `.devcontainer` folder.
