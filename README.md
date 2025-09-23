@@ -42,8 +42,8 @@ The system ensures that users can manage their files efficiently, collaborate se
 
 * **Language:** Python
 * **Storage:** Local Disk / AWS S3
-* **Vector Database:** (planned integrations: Pinecone, Weaviate, FAISS, etc.)
-* **Frameworks:** FastAPI / Flask (planned), TBD depending on contributions
+* **Vector Database:** (planned integrations: Qdrant)
+* **Frameworks:** FastAPI / Flask, TBD depending on contributions
 * **Authentication & Access Control:** Role-based user management
 
 ---
@@ -52,7 +52,7 @@ The system ensures that users can manage their files efficiently, collaborate se
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/ai-file-manager.git
+git clone https://github.com/mac10046/ai-file-manager.git
 cd ai-file-manager
 
 # Create a virtual environment
